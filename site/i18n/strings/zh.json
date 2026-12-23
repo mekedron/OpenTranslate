@@ -17,7 +17,6 @@
   "nav_privacy": "隐私",
 
   "title_github": "在 GitHub 上查看",
-  "title_bmc": "请我喝杯咖啡",
   "title_download": "下载",
 
   "theme_label": "主题",
@@ -83,13 +82,11 @@
   "dl_p": "前往 GitHub Releases 下载最新版本。Mac / iOS 的 App Store 上架正在筹备中。",
   "dl_btn_releases": "从 GitHub Releases 下载",
   "dl_btn_source": "查看源码",
-  "bmc_btn": "请我喝杯咖啡",
-  "bmc_note": "由一名独立开发者开发和维护。永久免费——一杯咖啡，就是让它走下去的动力。",
+  "support_note": "由一位住在芬兰的独立开发者开发和维护。在芬兰，免费做软件是合法的，但请人回赠一杯咖啡就算无证募款。在 GitHub 上点个星目前仍然合法。",
 
   "foot_tagline": "免费开源 · GPL-3.0-or-later",
   "foot_github": "GitHub",
   "foot_releases": "Releases",
-  "foot_bmc": "请我喝杯咖啡",
   "foot_attrib": "基于 Mengxi Ream 及众多贡献者的 <a href=\"https://github.com/mengxi-ream/read-frog\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--text-dim); text-decoration: underline;\">read-frog</a> 项目开发（同样采用 GPL-3.0-or-later）。OpenTranslate 将其改造为一款专注于 macOS &amp; iOS 的 Safari 翻译扩展。",
   "foot_copy": "© 2026 Nikita R 与 OpenTranslate 贡献者。"
 }

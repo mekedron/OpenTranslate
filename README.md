@@ -45,8 +45,9 @@ There's no App Store listing yet — for now, grab the latest build from
 
 ## Support
 
-OpenTranslate is built and maintained by one solo developer, for free. If it's useful to you,
-consider [buying me a coffee](https://buymeacoffee.com/mekedron) ☕ — it keeps the commits coming.
+OpenTranslate is built and maintained by one solo developer, for free.
+
+**No coffee button here.** I live in Finland, where making something for free is perfectly legal, but asking for a “thank you” coffee in return is unlicensed money collection, and a lone developer can't get the licence. So please keep your gratitude strictly non-monetary. A GitHub star is, as far as I know, still legal.
 
 ## License
 

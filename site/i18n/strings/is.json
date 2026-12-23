@@ -17,7 +17,6 @@
   "nav_privacy": "Persónuvernd",
 
   "title_github": "Skoða á GitHub",
-  "title_bmc": "Bjóddu mér kaffi",
   "title_download": "Sækja",
 
   "theme_label": "Þema",
@@ -83,13 +82,11 @@
   "dl_p": "Sæktu nýjustu útgáfuna á GitHub Releases. Útgáfa í App Store fyrir Mac og iOS er á leiðinni.",
   "dl_btn_releases": "Sækja á GitHub Releases",
   "dl_btn_source": "Skoða kóðann",
-  "bmc_btn": "Bjóddu mér kaffi",
-  "bmc_note": "Smíðuð og viðhaldið af einum þróunaraðila. Ókeypis um ókomna tíð — kaffibolli heldur verkefninu gangandi.",
+  "support_note": "Smíðað og viðhaldið af einum forritara í Finnlandi, þar sem löglegt er að búa til hugbúnað ókeypis en það telst fjársöfnun án leyfis að biðja um kaffibolla í staðinn. Stjarna á GitHub er enn leyfileg.",
 
   "foot_tagline": "Ókeypis og opinn kóði · GPL-3.0-or-later",
   "foot_github": "GitHub",
   "foot_releases": "Útgáfur",
-  "foot_bmc": "Bjóddu mér kaffi",
   "foot_attrib": "Byggt á <a href=\"https://github.com/mengxi-ream/read-frog\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--text-dim); text-decoration: underline;\">read-frog</a> eftir Mengxi Ream og aðra höfunda (einnig GPL-3.0-or-later). OpenTranslate þróar það áfram sem sérhæfðan Safari-þýðanda fyrir macOS &amp; iOS.",
   "foot_copy": "© 2026 Nikita R og höfundar OpenTranslate."
 }

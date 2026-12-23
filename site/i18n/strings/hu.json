@@ -17,7 +17,6 @@
   "nav_privacy": "Adatvédelem",
 
   "title_github": "Megtekintés a GitHubon",
-  "title_bmc": "Hívj meg egy kávéra",
   "title_download": "Letöltés",
 
   "theme_label": "Téma",
@@ -83,13 +82,11 @@
   "dl_p": "Töltsd le a legfrissebb változatot a GitHub Releases oldaláról. A Mac / iOS App Store-os megjelenés úton van.",
   "dl_btn_releases": "Letöltés a GitHub Releasesből",
   "dl_btn_source": "Forráskód megtekintése",
-  "bmc_btn": "Hívj meg egy kávéra",
-  "bmc_note": "Egyetlen fejlesztő készíti és tartja karban. Örökre ingyenes — egy kávé viszi tovább.",
+  "support_note": "Egyetlen finnországi fejlesztő készíti és tartja karban. Ott szabad ingyen szoftvert írni, de cserébe egy kávét kérni már engedély nélküli pénzgyűjtés. Egy GitHub-csillag még megengedett.",
 
   "foot_tagline": "Ingyenes és nyílt forráskódú · GPL-3.0-or-later",
   "foot_github": "GitHub",
   "foot_releases": "Kiadások",
-  "foot_bmc": "Hívj meg egy kávéra",
   "foot_attrib": "A <a href=\"https://github.com/mengxi-ream/read-frog\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--text-dim); text-decoration: underline;\">read-frog</a> alapján, amelyet Mengxi Ream és a közreműködők készítettek (szintén GPL-3.0-or-later). Az OpenTranslate ezt formálta célzott Safari-fordítóvá macOS &amp; iOS alá.",
   "foot_copy": "© 2026 Nikita R és az OpenTranslate közreműködői."
 }

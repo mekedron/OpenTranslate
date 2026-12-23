@@ -17,7 +17,6 @@
   "nav_privacy": "Приватність",
 
   "title_github": "Переглянути на GitHub",
-  "title_bmc": "Пригостити кавою",
   "title_download": "Завантажити",
 
   "theme_label": "Тема",
@@ -83,13 +82,11 @@
   "dl_p": "Завантажте останню збірку з GitHub Releases. Сторінка в Mac / iOS App Store — уже готується.",
   "dl_btn_releases": "Завантажити з GitHub Releases",
   "dl_btn_source": "Переглянути код",
-  "bmc_btn": "Пригостити кавою",
-  "bmc_note": "Створює і підтримує один розробник. Безкоштовно назавжди — а кава допомагає рухатися далі.",
+  "support_note": "Усе це робить і підтримує один розробник із Фінляндії. Робити програми безкоштовно там можна, а попросити за це чашку кави не можна: це збір грошей без ліцензії. Зірка на GitHub поки що дозволена.",
 
   "foot_tagline": "Безкоштовно, відкритий код · GPL-3.0-or-later",
   "foot_github": "GitHub",
   "foot_releases": "Релізи",
-  "foot_bmc": "Пригостити кавою",
   "foot_attrib": "Створено на основі <a href=\"https://github.com/mengxi-ream/read-frog\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--text-dim); text-decoration: underline;\">read-frog</a> від Mengxi Ream і контриб'юторів (також GPL-3.0-or-later). OpenTranslate перетворює його на сфокусований перекладач для Safari на macOS &amp; iOS.",
   "foot_copy": "© 2026 Nikita R та контриб'ютори OpenTranslate."
 }

@@ -17,7 +17,6 @@
   "nav_privacy": "Privacy",
 
   "title_github": "Guarda su GitHub",
-  "title_bmc": "Offrimi un caffè",
   "title_download": "Scarica",
 
   "theme_label": "Tema",
@@ -83,13 +82,11 @@
   "dl_p": "Prendi l'ultima build da GitHub Releases. La pubblicazione su App Store per Mac e iOS è in arrivo.",
   "dl_btn_releases": "Scarica da GitHub Releases",
   "dl_btn_source": "Vedi il codice",
-  "bmc_btn": "Offrimi un caffè",
-  "bmc_note": "Sviluppata e mantenuta da una sola persona. Gratuita per sempre — un caffè la tiene in vita.",
+  "support_note": "Creato e mantenuto da un solo sviluppatore in Finlandia, dove è legale fare software gratis, ma chiedere un caffè in cambio è una raccolta di denaro senza licenza. Una stella su GitHub è ancora consentita.",
 
   "foot_tagline": "Gratuita e open source · GPL-3.0-or-later",
   "foot_github": "GitHub",
   "foot_releases": "Release",
-  "foot_bmc": "Offrimi un caffè",
   "foot_attrib": "Basata su <a href=\"https://github.com/mengxi-ream/read-frog\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--text-dim); text-decoration: underline;\">read-frog</a> di Mengxi Ream e collaboratori (anch'essa GPL-3.0-or-later). OpenTranslate la trasforma in un traduttore Safari dedicato per macOS &amp; iOS.",
   "foot_copy": "© 2026 Nikita R e i collaboratori di OpenTranslate."
 }

@@ -49,7 +49,7 @@
     --border: rgba(0,0,0,0.09); --border-strong: rgba(0,0,0,0.14);
     --accent: #4f46e5; --accent-soft: rgba(79,70,229,0.1);
     --accent-2: #1f9d63; --accent-2-soft: rgba(31,157,99,0.1);
-    --gold: #f5b81f; --gold-2: #f0a500; --gold-text: #3a2c00;
+   
     --seg-active: #ffffff; --seg-active-text: #1d1d1f;
     --glass: rgba(255,255,255,0.62);
     --shadow: 0 12px 44px rgba(0,0,0,0.08);
@@ -61,7 +61,7 @@
     --border: rgba(255,255,255,0.1); --border-strong: rgba(255,255,255,0.18);
     --accent: #8b86ff; --accent-soft: rgba(139,134,255,0.14);
     --accent-2: #34d399; --accent-2-soft: rgba(52,211,153,0.13);
-    --gold: #ffcf4d; --gold-2: #ffbe1a; --gold-text: #2e2200;
+   
     --seg-active: #3a3a42; --seg-active-text: #f5f5f7;
     --glass: rgba(18,18,22,0.55);
     --shadow: 0 12px 44px rgba(0,0,0,0.5);
@@ -182,11 +182,9 @@
   }
   .hv-nav:hover { color: var(--text); background: var(--accent-soft); }
   .hv-icon:hover { color: var(--text); border-color: var(--text-dim); }
-  .hv-coffee-sm:hover { filter: brightness(1.06); }
   .hv-primary-sm:hover { filter: brightness(1.08); }
   .hv-primary:hover { filter: brightness(1.08); transform: translateY(-1px); }
   .hv-outline:hover { border-color: var(--text-dim); }
-  .hv-coffee:hover { filter: brightness(1.05); transform: translateY(-1px); }
 </style>
 <script>
   (function(){ try { var c = localStorage.getItem('ot-theme') || 'auto'; var r = c === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : c; document.documentElement.setAttribute('data-theme', r); } catch(e){} })();
@@ -246,10 +244,6 @@
         <a href="https://github.com/mekedron/OpenTranslate" target="_blank" rel="noopener" title="{{title_github}}" aria-label="{{title_github}}" data-r="gh-pill" style="display: inline-flex; align-items: center; justify-content: center; gap: 5px; height: 34px; padding: 0 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--text-dim); text-decoration: none; flex-shrink: 0;" class="hv-icon">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5A10.5 10.5 0 0 0 8.68 22c.53.1.72-.23.72-.5v-1.8c-2.93.64-3.55-1.26-3.55-1.26-.48-1.22-1.17-1.55-1.17-1.55-.96-.65.07-.64.07-.64 1.06.08 1.62 1.09 1.62 1.09.94 1.62 2.47 1.15 3.07.88.1-.68.37-1.15.67-1.41-2.34-.27-4.8-1.17-4.8-5.2 0-1.15.41-2.09 1.09-2.83-.11-.27-.47-1.34.1-2.8 0 0 .89-.28 2.9 1.08a10 10 0 0 1 5.28 0c2.01-1.36 2.9-1.08 2.9-1.08.57 1.46.21 2.53.1 2.8.68.74 1.09 1.68 1.09 2.83 0 4.04-2.47 4.93-4.82 5.19.38.33.72.97.72 1.96v2.9c0 .28.19.61.73.5A10.5 10.5 0 0 0 12 1.5z"></path></svg>
           <span id="gh-star-count" style="font-size: 12.5px; font-weight: 700;"></span>
-        </a>
-
-        <a href="https://buymeacoffee.com/mekedron" target="_blank" rel="noopener" title="{{title_bmc}}" aria-label="{{title_bmc}}" style="display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 10px; border: 1px solid transparent; background: linear-gradient(180deg, var(--gold), var(--gold-2)); color: var(--gold-text); text-decoration: none; flex-shrink: 0; box-shadow: 0 2px 9px rgba(240,165,0,0.38);" class="hv-coffee-sm">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5h13v4.5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"></path><path d="M17 9.5h2.1a2.4 2.4 0 0 1 0 4.8H17"></path><path d="M7.5 2.8v2M10.5 2.4v2.4M13.5 2.8v2"></path></svg>
         </a>
 
         <a href="#download" title="{{title_download}}" aria-label="{{title_download}}" style="display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 10px; border: 1px solid transparent; background: var(--accent); color: #fff; text-decoration: none; flex-shrink: 0;" class="hv-primary-sm">
@@ -481,10 +475,7 @@
       </div>
 
       <div style="margin-top: 44px; padding-top: 38px; border-top: 1px solid var(--border); max-width: 560px; margin-left: auto; margin-right: auto;">
-        <a href="https://buymeacoffee.com/mekedron" target="_blank" rel="noopener" style="text-decoration: none; font-size: 17px; font-weight: 650; color: var(--gold-text); background: linear-gradient(180deg, var(--gold), var(--gold-2)); padding: 15px 30px; border-radius: 14px; box-shadow: 0 8px 26px rgba(240,165,0,0.4); display: inline-flex; align-items: center; gap: 10px;" class="hv-coffee">
-          <span style="font-size: 20px;">☕</span> {{bmc_btn}}
-        </a>
-        <p style="font-size: 14.5px; color: var(--text-dim); margin-top: 16px; line-height: 1.55;">{{bmc_note}}</p>
+        <p style="font-size: 14.5px; color: var(--text-dim); line-height: 1.55;">{{support_note}}</p>
       </div>
     </section>
 
@@ -503,7 +494,6 @@
       <nav style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
         <a href="https://github.com/mekedron/OpenTranslate" target="_blank" rel="noopener" style="text-decoration: none; font-size: 14px; font-weight: 500; color: var(--text-dim); padding: 8px 12px; border-radius: 8px;" class="hv-nav">{{foot_github}}</a>
         <a href="https://github.com/mekedron/OpenTranslate/releases" target="_blank" rel="noopener" style="text-decoration: none; font-size: 14px; font-weight: 500; color: var(--text-dim); padding: 8px 12px; border-radius: 8px;" class="hv-nav">{{foot_releases}}</a>
-        <a href="https://buymeacoffee.com/mekedron" target="_blank" rel="noopener" style="text-decoration: none; font-size: 14px; font-weight: 500; color: var(--text-dim); padding: 8px 12px; border-radius: 8px;" class="hv-nav">{{foot_bmc}}</a>
       </nav>
     </div>
     <div style="max-width: 1160px; margin: 0 auto; padding: 0 24px 36px;">

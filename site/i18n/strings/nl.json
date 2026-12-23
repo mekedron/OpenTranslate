@@ -17,7 +17,6 @@
   "nav_privacy": "Privacy",
 
   "title_github": "Bekijk op GitHub",
-  "title_bmc": "Trakteer me op een koffie",
   "title_download": "Downloaden",
 
   "theme_label": "Thema",
@@ -83,13 +82,11 @@
   "dl_p": "Pak de nieuwste versie van GitHub Releases. Een plek in de App Store voor Mac / iOS is onderweg.",
   "dl_btn_releases": "Download via GitHub Releases",
   "dl_btn_source": "Bekijk de broncode",
-  "bmc_btn": "Trakteer me op een koffie",
-  "bmc_note": "Gebouwd en onderhouden door één ontwikkelaar. Voor altijd gratis — een koffie houdt het gaande.",
+  "support_note": "Gebouwd en onderhouden door één ontwikkelaar in Finland, waar je gratis software mag maken, maar een kop koffie als bedankje vragen geldt als geldinzameling zonder vergunning. Een ster op GitHub mag nog wel.",
 
   "foot_tagline": "Gratis en open source · GPL-3.0-or-later",
   "foot_github": "GitHub",
   "foot_releases": "Releases",
-  "foot_bmc": "Trakteer me op een koffie",
   "foot_attrib": "Gebaseerd op <a href=\"https://github.com/mengxi-ream/read-frog\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--text-dim); text-decoration: underline;\">read-frog</a> van Mengxi Ream en bijdragers (eveneens GPL-3.0-or-later). OpenTranslate maakt er een toegespitste Safari-vertaler van voor macOS &amp; iOS.",
   "foot_copy": "© 2026 Nikita R en OpenTranslate-bijdragers."
 }

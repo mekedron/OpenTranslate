@@ -17,7 +17,6 @@
   "nav_privacy": "Confidențialitate",
 
   "title_github": "Vezi pe GitHub",
-  "title_bmc": "Fă-mi cinste cu o cafea",
   "title_download": "Descarcă",
 
   "theme_label": "Temă",
@@ -83,13 +82,11 @@
   "dl_p": "Ia cea mai recentă versiune de pe GitHub Releases. Apariția în App Store pentru Mac și iOS urmează în curând.",
   "dl_btn_releases": "Descarcă de pe GitHub Releases",
   "dl_btn_source": "Vezi codul sursă",
-  "bmc_btn": "Fă-mi cinste cu o cafea",
-  "bmc_note": "Construit și întreținut de un singur dezvoltator. Gratuit pentru totdeauna — o cafea îl ține în viață.",
+  "support_note": "Creat și întreținut de un singur dezvoltator din Finlanda, unde este legal să faci software gratuit, dar să ceri o cafea în schimb înseamnă colectare de bani fără licență. O stea pe GitHub este încă permisă.",
 
   "foot_tagline": "Gratuit și open source · GPL-3.0-or-later",
   "foot_github": "GitHub",
   "foot_releases": "Versiuni",
-  "foot_bmc": "Fă-mi cinste cu o cafea",
   "foot_attrib": "Bazat pe <a href=\"https://github.com/mengxi-ream/read-frog\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--text-dim); text-decoration: underline;\">read-frog</a> de Mengxi Ream și colaboratori (tot GPL-3.0-or-later). OpenTranslate îl transformă într-un traducător Safari dedicat pentru macOS &amp; iOS.",
   "foot_copy": "© 2026 Nikita R și colaboratorii OpenTranslate."
 }

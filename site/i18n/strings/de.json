@@ -17,7 +17,6 @@
   "nav_privacy": "Datenschutz",
 
   "title_github": "Auf GitHub ansehen",
-  "title_bmc": "Spendier mir einen Kaffee",
   "title_download": "Herunterladen",
 
   "theme_label": "Design",
@@ -83,13 +82,11 @@
   "dl_p": "Lade den aktuellen Build von GitHub Releases. Ein Eintrag im Mac / iOS App Store ist in Arbeit.",
   "dl_btn_releases": "Von GitHub Releases laden",
   "dl_btn_source": "Quellcode ansehen",
-  "bmc_btn": "Spendier mir einen Kaffee",
-  "bmc_note": "Von einem einzelnen Entwickler gebaut und gepflegt. Für immer kostenlos — ein Kaffee hält es am Laufen.",
+  "support_note": "Entwickelt und gepflegt von einem einzelnen Entwickler in Finnland. Dort darf man Software verschenken, aber wer dafür um einen Kaffee bittet, sammelt Geld ohne Genehmigung. Ein Stern auf GitHub ist noch erlaubt.",
 
   "foot_tagline": "Kostenlos & quelloffen · GPL-3.0-or-later",
   "foot_github": "GitHub",
   "foot_releases": "Releases",
-  "foot_bmc": "Spendier mir einen Kaffee",
   "foot_attrib": "Basiert auf <a href=\"https://github.com/mengxi-ream/read-frog\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--text-dim); text-decoration: underline;\">read-frog</a> von Mengxi Ream und Mitwirkenden (ebenfalls GPL-3.0-or-later). OpenTranslate macht daraus einen fokussierten Safari-Übersetzer für macOS &amp; iOS.",
   "foot_copy": "© 2026 Nikita R und die OpenTranslate-Mitwirkenden."
 }

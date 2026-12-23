@@ -17,7 +17,6 @@
   "nav_privacy": "Yksityisyys",
 
   "title_github": "Katso GitHubissa",
-  "title_bmc": "Tarjoa kahvit",
   "title_download": "Lataa",
 
   "theme_label": "Teema",
@@ -83,13 +82,11 @@
   "dl_p": "Lataa uusin versio GitHub Releasesista. Mac- ja iOS-julkaisu App Storessa on työn alla.",
   "dl_btn_releases": "Lataa GitHub Releasesista",
   "dl_btn_source": "Katso lähdekoodi",
-  "bmc_btn": "Tarjoa kahvit",
-  "bmc_note": "Yhden kehittäjän tekemä ja ylläpitämä. Ilmainen ikuisesti — kahvi pitää projektin käynnissä.",
+  "support_note": "Yhden Suomessa asuvan kehittäjän tekemä ja ylläpitämä. Ohjelmia saa täällä tehdä ilmaiseksi, mutta kahvikupin pyytäminen kiitokseksi on luvatonta rahankeräystä. GitHub-tähti on vielä sallittu.",
 
   "foot_tagline": "Ilmainen ja avoin · GPL-3.0-or-later",
   "foot_github": "GitHub",
   "foot_releases": "Julkaisut",
-  "foot_bmc": "Tarjoa kahvit",
   "foot_attrib": "Perustuu projektiin <a href=\"https://github.com/mengxi-ream/read-frog\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--text-dim); text-decoration: underline;\">read-frog</a>, jonka ovat tehneet Mengxi Ream ja muut osallistujat (myös GPL-3.0-or-later). OpenTranslate muokkaa siitä keskittyneen Safari-kääntäjän macOS- &amp; iOS-laitteille.",
   "foot_copy": "© 2026 Nikita R ja OpenTranslate-kehittäjät."
 }

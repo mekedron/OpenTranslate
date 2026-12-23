@@ -17,7 +17,6 @@
   "nav_privacy": "Privatliv",
 
   "title_github": "Se på GitHub",
-  "title_bmc": "Giv mig en kop kaffe",
   "title_download": "Hent",
 
   "theme_label": "Tema",
@@ -83,13 +82,11 @@
   "dl_p": "Hent den nyeste version fra GitHub Releases. En udgave i Mac / iOS App Store er på vej.",
   "dl_btn_releases": "Hent fra GitHub Releases",
   "dl_btn_source": "Se kildekoden",
-  "bmc_btn": "Giv mig en kop kaffe",
-  "bmc_note": "Bygget og vedligeholdt af én enkelt udvikler. Gratis for altid — en kop kaffe holder projektet i gang.",
+  "support_note": "Bygget og vedligeholdt af én udvikler i Finland, hvor det er lovligt at lave software gratis, men ulovlig pengeindsamling at bede om en kop kaffe til gengæld. En stjerne på GitHub er stadig tilladt.",
 
   "foot_tagline": "Gratis og åben kildekode · GPL-3.0-or-later",
   "foot_github": "GitHub",
   "foot_releases": "Releases",
-  "foot_bmc": "Giv mig en kop kaffe",
   "foot_attrib": "Baseret på <a href=\"https://github.com/mengxi-ream/read-frog\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--text-dim); text-decoration: underline;\">read-frog</a> af Mengxi Ream og bidragydere (også GPL-3.0-or-later). OpenTranslate omdanner den til en fokuseret Safari-oversætter til macOS &amp; iOS.",
   "foot_copy": "© 2026 Nikita R og OpenTranslate-bidragydere."
 }

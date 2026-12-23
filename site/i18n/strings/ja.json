@@ -17,7 +17,6 @@
   "nav_privacy": "プライバシー",
 
   "title_github": "GitHub で見る",
-  "title_bmc": "コーヒーを一杯おごる",
   "title_download": "ダウンロード",
 
   "theme_label": "テーマ",
@@ -83,13 +82,11 @@
   "dl_p": "最新ビルドは GitHub Releases から。Mac / iOS の App Store 版も準備中です。",
   "dl_btn_releases": "GitHub Releases からダウンロード",
   "dl_btn_source": "ソースコードを見る",
-  "bmc_btn": "コーヒーを一杯おごる",
-  "bmc_note": "個人開発者がひとりで作り、育てています。ずっと無料です。コーヒー一杯が開発の支えになります。",
+  "support_note": "フィンランド在住の個人開発者が一人で開発・保守しています。フィンランドでは、ソフトを無料で作るのは合法ですが、お礼にコーヒーをお願いすると無許可の募金になります。GitHubのスターはまだ合法です。",
 
   "foot_tagline": "無料・オープンソース · GPL-3.0-or-later",
   "foot_github": "GitHub",
   "foot_releases": "リリース",
-  "foot_bmc": "コーヒーを一杯おごる",
   "foot_attrib": "Mengxi Ream 氏とコントリビューターによる <a href=\"https://github.com/mengxi-ream/read-frog\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--text-dim); text-decoration: underline;\">read-frog</a>（同じく GPL-3.0-or-later）をベースにしています。OpenTranslate は macOS &amp; iOS 向けの Safari 翻訳拡張機能として、それを作り直したものです。",
   "foot_copy": "© 2026 Nikita R および OpenTranslate コントリビューター"
 }

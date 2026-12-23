@@ -17,7 +17,6 @@
   "nav_privacy": "Απόρρητο",
 
   "title_github": "Δείτε το στο GitHub",
-  "title_bmc": "Κεράστε με έναν καφέ",
   "title_download": "Λήψη",
 
   "theme_label": "Θέμα",
@@ -83,13 +82,11 @@
   "dl_p": "Κατεβάστε την τελευταία έκδοση από το GitHub Releases. Η κυκλοφορία στο App Store για Mac / iOS έρχεται σύντομα.",
   "dl_btn_releases": "Λήψη από το GitHub Releases",
   "dl_btn_source": "Δείτε τον κώδικα",
-  "bmc_btn": "Κεράστε με έναν καφέ",
-  "bmc_note": "Φτιάχνεται και συντηρείται από έναν μόνο προγραμματιστή. Δωρεάν για πάντα — ένας καφές το κρατάει ζωντανό.",
+  "support_note": "Δημιουργείται και συντηρείται από έναν μόνο προγραμματιστή στη Φινλανδία, όπου είναι νόμιμο να φτιάχνεις δωρεάν λογισμικό, αλλά το να ζητήσεις έναν καφέ ως αντάλλαγμα είναι έρανος χωρίς άδεια. Ένα αστέρι στο GitHub επιτρέπεται ακόμη.",
 
   "foot_tagline": "Δωρεάν και ανοιχτού κώδικα · GPL-3.0-or-later",
   "foot_github": "GitHub",
   "foot_releases": "Εκδόσεις",
-  "foot_bmc": "Κεράστε με έναν καφέ",
   "foot_attrib": "Βασισμένο στο <a href=\"https://github.com/mengxi-ream/read-frog\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--text-dim); text-decoration: underline;\">read-frog</a> του Mengxi Ream και των συνεισφερόντων (επίσης GPL-3.0-or-later). Το OpenTranslate το προσαρμόζει σε έναν εστιασμένο μεταφραστή για το Safari σε macOS &amp; iOS.",
   "foot_copy": "© 2026 Nikita R και συνεισφέροντες του OpenTranslate."
 }

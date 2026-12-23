@@ -17,7 +17,6 @@
   "nav_privacy": "Gizlilik",
 
   "title_github": "GitHub'da görüntüle",
-  "title_bmc": "Bana bir kahve ısmarla",
   "title_download": "İndir",
 
   "theme_label": "Tema",
@@ -83,13 +82,11 @@
   "dl_p": "En son sürümü GitHub Releases'ten indirin. Mac / iOS App Store yayını da yolda.",
   "dl_btn_releases": "GitHub Releases'ten indir",
   "dl_btn_source": "Kaynağı görüntüle",
-  "bmc_btn": "Bana bir kahve ısmarla",
-  "bmc_note": "Tek bir geliştirici tarafından yazılıp sürdürülüyor. Sonsuza dek ücretsiz — bir kahve devam etmesini sağlar.",
+  "support_note": "Finlandiya’da yaşayan tek bir geliştirici tarafından yapılıyor ve sürdürülüyor. Orada ücretsiz yazılım yapmak yasal, ama karşılığında bir kahve istemek izinsiz para toplamak sayılıyor. GitHub’da yıldız vermek hâlâ serbest.",
 
   "foot_tagline": "Ücretsiz ve açık kaynak · GPL-3.0-or-later",
   "foot_github": "GitHub",
   "foot_releases": "Sürümler",
-  "foot_bmc": "Bana bir kahve ısmarla",
   "foot_attrib": "Mengxi Ream ve katkıda bulunanların geliştirdiği <a href=\"https://github.com/mengxi-ream/read-frog\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--text-dim); text-decoration: underline;\">read-frog</a> projesini temel alır (o da GPL-3.0-or-later). OpenTranslate bunu macOS &amp; iOS için odaklanmış bir Safari çevirmenine dönüştürür.",
   "foot_copy": "© 2026 Nikita R ve OpenTranslate katkıda bulunanları."
 }

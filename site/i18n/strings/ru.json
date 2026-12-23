@@ -17,7 +17,6 @@
   "nav_privacy": "Приватность",
 
   "title_github": "Открыть на GitHub",
-  "title_bmc": "Купить мне кофе",
   "title_download": "Скачать",
 
   "theme_label": "Тема",
@@ -83,13 +82,11 @@
   "dl_p": "Свежая сборка — в GitHub Releases. Публикация в App Store для Mac и iOS уже на подходе.",
   "dl_btn_releases": "Скачать из GitHub Releases",
   "dl_btn_source": "Смотреть код",
-  "bmc_btn": "Купить мне кофе",
-  "bmc_note": "Всё это делает и поддерживает один разработчик. Бесплатно навсегда — чашка кофе помогает не останавливаться.",
+  "support_note": "Всё это делает и поддерживает один разработчик из Финляндии. Делать программы бесплатно там можно, а попросить за это чашку кофе нельзя: это сбор денег без лицензии. Звезда на GitHub пока разрешена.",
 
   "foot_tagline": "Бесплатно и с открытым кодом · GPL-3.0-or-later",
   "foot_github": "GitHub",
   "foot_releases": "Релизы",
-  "foot_bmc": "Купить мне кофе",
   "foot_attrib": "Основано на <a href=\"https://github.com/mengxi-ream/read-frog\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--text-dim); text-decoration: underline;\">read-frog</a> от Mengxi Ream и участников проекта (тоже под GPL-3.0-or-later). OpenTranslate превращает его в специализированный переводчик для Safari на macOS &amp; iOS.",
   "foot_copy": "© 2026 Nikita R и участники проекта OpenTranslate."
 }

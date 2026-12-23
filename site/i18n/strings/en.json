@@ -17,7 +17,6 @@
   "nav_privacy": "Privacy",
 
   "title_github": "View on GitHub",
-  "title_bmc": "Buy me a coffee",
   "title_download": "Download",
 
   "theme_label": "Theme",
@@ -83,13 +82,11 @@
   "dl_p": "Grab the latest build from GitHub Releases. A Mac / iOS App Store listing is on the way.",
   "dl_btn_releases": "Download from GitHub Releases",
   "dl_btn_source": "View source",
-  "bmc_btn": "Buy me a coffee",
-  "bmc_note": "Built and maintained by one solo developer. Free forever — a coffee keeps it going.",
+  "support_note": "Built and maintained by one solo developer in Finland, where making software for free is legal but asking for a coffee in return is unlicensed money collection. A GitHub star is still allowed.",
 
   "foot_tagline": "Free & open source · GPL-3.0-or-later",
   "foot_github": "GitHub",
   "foot_releases": "Releases",
-  "foot_bmc": "Buy me a coffee",
   "foot_attrib": "Based on <a href=\"https://github.com/mengxi-ream/read-frog\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--text-dim); text-decoration: underline;\">read-frog</a> by Mengxi Ream and contributors (also GPL-3.0-or-later). OpenTranslate adapts it into a focused Safari translator for macOS &amp; iOS.",
   "foot_copy": "© 2026 Nikita R and OpenTranslate contributors."
 }
